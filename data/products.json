@@ -1,0 +1,44 @@
+[{
+    "name":"OPPO K12 5G",
+    "price":245.67,
+    "description":"OPPO K12 5G is a Powerfull device",
+    "ratings": 4.5,
+    "images": [
+        {
+            "image":"/images/oppo.jpg"
+        }
+    ],
+    "category":"Mobile Phones",
+    "seller":"Amazon",
+    "stock":5
+},
+{
+  "name":" VIVO 5G",
+    "price":245.67,
+    "description":"OPPO K12 5G is a Powerfull device",
+    "ratings": 4.5,
+    "images": [
+        {
+            "image":"/images/oppo.jpg"
+        }
+    ],
+    "category":"Mobile Phones",
+    "seller":"Amazon",
+    "stock":5  
+},
+{
+    "name":"SAMSUNG 5G",
+    "price":245.67,
+    "description":"OPPO K12 5G is a Powerfull device",
+    "ratings": 4.5,
+    "images": [
+        {
+            "image":"/images/oppo.jpg"
+        }
+    ],
+    "category":"Mobile Phones",
+    "seller":"Amazon",
+    "stock":5
+}
+
+]
